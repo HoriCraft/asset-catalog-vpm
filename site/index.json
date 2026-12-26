@@ -1,5 +1,5 @@
 {
-  "name": "HoriCraft BOOTHアセットプレイリスト / BOOTH Asset Playlist",
+  "name": "HoriCraft",
   "id": "com.horicraft.asset-catalog.vpm",
   "author": "HoriCraft",
   "url": "https://horicraft.github.io/asset-catalog-vpm/index.json",
@@ -260,6 +260,21 @@
           "vpmDependencies": {},
           "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-2.0.0-beta.3.zip",
           "zipSHA256": "dd4a8454e39871ddc7c5a541ff7695a43c698d9bdee8b14696586f321910796c"
+        },
+        "2.0.0-beta.4": {
+          "name": "com.horicraft.booth-library-unity",
+          "displayName": "HoriCraft BOOTHアセットプレイリスト",
+          "version": "2.0.0-beta.4",
+          "unity": "2022.3",
+          "license": "SEE LICENSE.md",
+          "description": "A paid, offline-activated unofficial Unity Editor extension by HoriCraft that connects to BOOTH Library Manager to browse products and link imported assets.",
+          "author": {
+            "name": "HoriCraft",
+            "email": "h.sorevolu@gmail.com"
+          },
+          "vpmDependencies": {},
+          "url": "https://horicraft.github.io/asset-catalog-vpm/packages/com.horicraft.booth-library-unity-2.0.0-beta.4.zip",
+          "zipSHA256": "3113512557373f34f5f317b8ae0e091e535bb9c7db700134d29eeb7b3350211e"
         }
       }
     }
